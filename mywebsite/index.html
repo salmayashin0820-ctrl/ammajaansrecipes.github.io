@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Home - Ammajaan's Recipes</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<script src="js/script.js"></script>
+</head>
+<body>
+	<div id="header">
+		<p class="title">Ammajaan's Recipes</p>
+		<p class="tagline">Homemade Bangladeshi flavors</p>
+		<ul>
+			<li><a href="index.html" class="current">Home</a></li>
+			<li><a href="menu.html">Specials</a></li>
+			<li><a href="blog.html">Recipes</a></li>
+			<li><a href="about.html">About Me</a></li>
+		</ul>
+	</div>
+	<div id="content">
+		<h1>Welcome to Ammajaan's Recipes</h1>
+		<p>This is my collection of homemade Bangladeshi recipes and everyday comfort treats, inspired by home. Browse the <a href="blog.html">recipes</a> or see the <a href="menu.html">specials</a>.</p>
+
+		<div class="card" id="scalerBox">
+			<h2>Serving Calculator</h2>
+			<p>How many people are you cooking Bangladeshi Chicken Biryani for?</p>
+			<label for="servings">Servings (1-50):</label><br>
+			<input type="number" id="servings" min="1" max="50" value="4">
+			<button type="button" onclick="scaleServings()">Calculate Ingredients</button>
+			<div id="scalerResult">Enter a number and press the button.</div>
+		</div>
+
+		<div class="card" id="suggestionBox">
+			<h2>Suggest a Recipe</h2>
+			<p>Is there a family dish you would like me to post? Tell me about it.</p>
+			<form onsubmit="submitSuggestion(event)">
+				<label for="recipeName">Recipe name:</label><br>
+				<input type="text" id="recipeName" required placeholder="e.g., Shorshe Ilish"><br><br>
+				<label for="recipeNotes">Notes:</label><br>
+				<textarea id="recipeNotes" rows="3" required placeholder="Ingredients, spices, or why you love it"></textarea><br>
+				<button type="submit">Send Suggestion</button>
+			</form>
+			<p id="suggestionStatus"></p>
+		</div>
+
+	</div>
+	<div id="footer">
+		<p>Student ID: 26224553 | Name: Omi Salma Yeasmin | <a href="mailto:s26224553@al.tiu.ac.jp">s26224553@al.tiu.ac.jp</a></p>
+		<p>Phone: 090-1234-5678</p>
+		<p class="social">
+			<a href="https://www.facebook.com/fahrinfaizaa/" target="_blank">Facebook</a> |
+			<a href="https://www.instagram.com/khudalagse/" target="_blank">Instagram</a> |
+			<a href="https://x.com/khudalagse?lang=en" target="_blank">X (Twitter)</a> |
+			<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank">YouTube</a>
+		</p>
+		<p class="template-link">Original template: <a href="https://freewebsitetemplates.com/preview/pizzapastawebtemplate/index.html" target="_blank">Pizza Pasta Template</a></p>
+	</div>
+</body>
+</html>

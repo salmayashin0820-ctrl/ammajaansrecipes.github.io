@@ -1,0 +1,66 @@
+/* ===== Ammajaan's Recipes - one stylesheet for all pages ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #3b2a20;
+  background-color: #fff8ee;
+}
+
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: #8a2c0d; line-height: 1.25; }
+h1 { font-size: 2rem; margin-top: 0; }
+h2 { font-size: 1.5rem; margin-top: 2rem; }
+h3 { font-size: 1.1rem; margin-bottom: 0.3rem; }
+a { color: #b3400f; }
+a:hover { color: #7a2208; }
+
+/* ----- header and navigation ----- */
+#header { background-color: #8a2c0d; color: #ffffff; text-align: center; padding: 20px 10px 0; }
+#header .title { font-family: Georgia, serif; font-size: 2rem; margin: 0; }
+#header .tagline { margin: 4px 0 14px; color: #ffd9a8; }
+#header ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; }
+#header a { display: block; padding: 10px 18px; color: #ffffff; text-decoration: none; border-radius: 8px 8px 0 0; }
+#header a:hover { background-color: #b3400f; }
+#header a.current { background-color: #fff8ee; color: #8a2c0d; font-weight: bold; }
+
+/* ----- main content ----- */
+#content { max-width: 900px; margin: 0 auto; padding: 24px 16px 40px; }
+
+/* cards */
+.card { background-color: #ffffff; border: 1px solid #ecd9c0; border-radius: 12px; padding: 18px 22px; margin: 22px 0; box-shadow: 0 2px 6px rgba(90, 50, 20, 0.12); }
+.card h2 { margin-top: 0; }
+
+/* ----- recipes ----- */
+.recipe { overflow: hidden; }
+.recipe img { float: right; width: 260px; height: 190px; object-fit: cover; border-radius: 10px; margin: 0 0 12px 20px; }
+.recipe ul, .recipe ol { margin-top: 0.3rem; }
+
+/* ----- tables ----- */
+table { width: 100%; border-collapse: collapse; background-color: #ffffff; }
+th, td { padding: 10px 12px; text-align: left; border: 1px solid #ecd9c0; }
+th { background-color: #8a2c0d; color: #ffffff; }
+tr:nth-child(even) td { background-color: #fff3e2; }
+
+/* ----- form and calculator (index) ----- */
+label { font-weight: bold; }
+input[type="text"], input[type="number"], textarea { width: 100%; max-width: 420px; padding: 8px; border: 1px solid #c9a98a; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+input[type="number"] { max-width: 120px; }
+button { background-color: #b3400f; color: #ffffff; border: none; border-radius: 6px; padding: 9px 18px; font-size: 1rem; cursor: pointer; margin-top: 8px; }
+button:hover { background-color: #8a2c0d; }
+#scalerResult, #suggestionStatus { margin-top: 12px; font-weight: bold; color: #1f6b3a; }
+#scalerResult ul { font-weight: normal; color: #3b2a20; margin: 6px 0 0; }
+.error { color: #b00020 !important; }
+
+/* ----- footer ----- */
+#footer { background-color: #3b2a20; color: #f6e6d2; text-align: center; padding: 18px 12px; font-size: 0.95rem; }
+#footer a { color: #ffd9a8; }
+#footer p { margin: 4px 0; }
+#footer .template-link { margin-top: 12px; font-size: 1.05rem; }
+#footer .template-link a { background-color: #ffd9a8; color: #5a1c06; font-weight: bold; padding: 4px 12px; border-radius: 14px; text-decoration: none; }
+#footer .template-link a:hover { background-color: #ffffff; }
+
+@media (max-width: 600px) {
+  .recipe img { float: none; display: block; width: 100%; margin: 0 0 12px; }
+}
